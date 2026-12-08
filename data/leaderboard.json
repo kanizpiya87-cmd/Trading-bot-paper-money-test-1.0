@@ -3,13 +3,13 @@
     "id": "root",
     "preset": "default",
     "alive": true,
-    "virtual_capital": 9951.92,
-    "gain_pct": -0.48,
-    "win_rate": 47.4,
-    "trades": 76,
-    "open_positions": 1,
-    "sharpe_lite": -0.104,
+    "virtual_capital": 9949.61,
+    "gain_pct": -0.5,
+    "win_rate": 46.8,
+    "trades": 77,
+    "open_positions": 0,
+    "sharpe_lite": -0.108,
     "max_drawdown_pct": 0.99,
-    "avg_pnl": -0.63
+    "avg_pnl": -0.65
   }
 ]
