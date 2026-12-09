@@ -578,7 +578,13 @@
         "capital_after": 9949.61
       }
     ],
-    "open_positions": {},
+    "open_positions": {
+      "QQQ": {
+        "entry_price": 643.9357,
+        "side": "buy",
+        "notional": 398.58
+      }
+    },
     "trading_paused_until": null
   }
 ]
