@@ -606,7 +606,23 @@
         "capital_after": 9941.47
       }
     ],
-    "open_positions": {},
+    "open_positions": {
+      "SPY": {
+        "entry_price": 729.3,
+        "side": "buy",
+        "notional": 398.26
+      },
+      "QQQ": {
+        "entry_price": 668.72,
+        "side": "buy",
+        "notional": 388.31
+      },
+      "AAPL": {
+        "entry_price": 341.0,
+        "side": "buy",
+        "notional": 384.54
+      }
+    },
     "trading_paused_until": null
   }
 ]
