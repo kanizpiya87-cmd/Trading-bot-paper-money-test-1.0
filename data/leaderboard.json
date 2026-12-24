@@ -7,7 +7,7 @@
     "gain_pct": -0.47,
     "win_rate": 47.6,
     "trades": 84,
-    "open_positions": 0,
+    "open_positions": 1,
     "sharpe_lite": -0.095,
     "max_drawdown_pct": 0.99,
     "avg_pnl": -0.56
