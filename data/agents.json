@@ -644,6 +644,11 @@
         "entry_price": 347.21,
         "side": "buy",
         "notional": 388.81
+      },
+      "SPY": {
+        "entry_price": 736.55,
+        "side": "sell",
+        "notional": 437.58
       }
     },
     "trading_paused_until": null
