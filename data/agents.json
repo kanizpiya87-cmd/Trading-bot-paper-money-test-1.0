@@ -29,12 +29,12 @@
       "position_size_pct": 0.05,
       "min_confidence": 0.35
     },
-    "virtual_capital": 9953.05705143163,
+    "virtual_capital": 9954.048281985562,
     "start_capital": 10000.0,
     "peak_capital": 10013.137056364298,
     "preset": "default",
-    "trade_count": 84,
-    "win_count": 40,
+    "trade_count": 85,
+    "win_count": 41,
     "alive": true,
     "created_at": "2026-08-27T00:20:26.981924+00:00",
     "trade_log": [
@@ -625,15 +625,16 @@
         "side": "buy",
         "pnl": 2.3,
         "capital_after": 9953.06
+      },
+      {
+        "time": "2026-12-28T03:28:51.568751+00:00",
+        "symbol": "SPY",
+        "side": "buy",
+        "pnl": 0.99,
+        "capital_after": 9954.05
       }
     ],
-    "open_positions": {
-      "SPY": {
-        "entry_price": 736.01,
-        "side": "buy",
-        "notional": 458.84
-      }
-    },
+    "open_positions": {},
     "trading_paused_until": null
   }
 ]
